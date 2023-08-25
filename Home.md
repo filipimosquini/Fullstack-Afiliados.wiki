@@ -2,6 +2,8 @@
 # Tarefas
 
 * Definição de arquitetura
+***
+
 * Elaboração da modelagem de dados
 
 # Arquitetura 
