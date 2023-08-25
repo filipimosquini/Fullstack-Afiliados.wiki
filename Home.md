@@ -3,6 +3,7 @@
 
 * Definição de arquitetura
 * Elaboração da modelagem de dados
+* Criação dos requisitos funcionais no backend
 
 # Arquitetura 
 
