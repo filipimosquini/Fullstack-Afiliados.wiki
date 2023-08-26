@@ -3,7 +3,8 @@
 
 * Definição de arquitetura
 * Elaboração da modelagem de dados
-* Criação dos requisitos funcionais no backend
+* [Backend] Criação da configuração básica da API
+* [Backend] Criação dos endpoints de criação de usuário e login
 
 # Arquitetura 
 
