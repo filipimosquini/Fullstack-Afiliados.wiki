@@ -25,12 +25,12 @@ _Surgiu uma nova demanda urgente e precisamos de uma área exclusiva para fazer 
 
 Data | Contexto | Motivação | Justificativa
 -- | -- | -- | --
-25/08/2023 | Arquitetura | Qual será o padrão de arquitetura do projeto? | Utilizaremos o padrão de arquitetura Three-Tier (Três camadas) devido a complexidade e escopo de demanda baixos.
-25/08/2023 | Requisito não funcional | Qual será o banco de dados utilizado no sistema? | Utilizaremos o MySQL por questões de opção e gratuidader.
+25/08/2023 | Arquitetura | Qual será o padrão de arquitetura do projeto? | Será utilizado o padrão de arquitetura Three-Tier (Três camadas) devido a complexidade e escopo de demanda baixos.
+25/08/2023 | Requisito não funcional | Qual será o banco de dados utilizado no sistema? | Será utilizado o MySQL por questões de opção e gratuidade.
 25/08/2023 | Requisito não funcional | Como a aplicação será executada? | Será utilizado o docker para prover toda a estrutura não funcional e o docker compose para a orquestração.
 25/08/2023 | Requisito não funcional | A aplicação trabalhará com autenticação? | Sim, Será utilizado o token JWT e para isso utilizaremos o AspNetIdentity para gerenciar a criação e validação do token nos endpoints.
-25/08/2023 | Requisito não funcional | Haverá algum log para as atividades do sistema? | Sim. utilizaremos o Serilog para capturar os logs e exibí-los em um console
-25/08/2023 | Backend | O projeto trabalhará com exceptions para listar erros esperados? | Não. Vamos adotar a proposta de validação de negócio utilizando o design by contracts, ou seja, tratarei exceptions de fato como exceptions (não se espera que o banco de dados caia!) e os erros de validação serão tratados como possíveis erros logo caso eles existam, serão retornados de forma amigável.
+25/08/2023 | Requisito não funcional | Haverá algum log para as atividades do sistema? | Sim. será utilizado o Serilog para capturar os logs e exibí-los em um console
+25/08/2023 | Backend | O projeto trabalhará com exceptions para listar erros esperados? | Não. Será adotada a proposta de validação de negócio utilizando o design by contracts, ou seja, tratarei exceptions de fato como exceptions (não se espera que o banco de dados caia!) e os erros de validação serão tratados como possíveis erros logo caso eles existam, serão retornados de forma amigável.
 25/08/2023 | Backend | Será utilizado o Fail Fast Validation? | Sim, quanto antes falhar, melhor!
 25/08/2023 | Backend | Criação do projeto Infra.CrossCutting | Criado para classificar classes que podem ser usados em mais de uma camada da arquitetura.
 25/08/2023 | Backend | Criação do projeto Infra.Ioc | Criado para configurar as dependências do container de injeção de dependências para que seja usada na configuração da API
