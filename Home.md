@@ -33,3 +33,4 @@ Data | Contexto | Motivação | Justificativa
 25/08/2023 | Backend | Será utilizado o Fail Fast Validation? | Sim, quanto antes falhar, melhor!
 25/08/2023 | Backend | Criação do projeto Infra.CrossCutting | Criado para classificar classes que podem ser usados em mais de uma camada da arquitetura.
 25/08/2023 | Backend | Criação do projeto Infra.Ioc | Criado para configurar as dependências do container de injeção de dependências para que seja usada na configuração da API
+25/08/2023 | Backend | Cria os endpoints de cadastro de usuário e login | Será criado para que possamos observar o uso de autenticação e autorização de acesso aos endpoints na aplicação
