@@ -21,6 +21,8 @@ _Surgiu uma nova demanda urgente e precisamos de uma área exclusiva para fazer 
 * Será criada uma tabela para produtos, vendedores, e tipos de transações para fins de normalização dos dados.
 * O conteúdo do arquivo será gravado em uma tabela de transações.
 
+![image](https://github.com/filipimosquini/Fullstack-Afiliados/assets/5280221/aa52fcc2-2c8a-4e3c-9086-54f49ca9ca4f)
+
 # Diário de desenvolvimento
 
 Data | Contexto | Motivação | Justificativa
