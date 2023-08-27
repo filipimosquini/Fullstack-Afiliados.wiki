@@ -37,3 +37,4 @@ Data | Contexto | Motivação | Justificativa
 25/08/2023 | Backend | Criação do projeto Infra.CrossCutting | Criado para classificar classes que podem ser usados em mais de uma camada da arquitetura.
 25/08/2023 | Backend | Criação do projeto Infra.Ioc | Criado para configurar as dependências do container de injeção de dependências para que seja usada na configuração da API
 25/08/2023 | Backend | Criação dos endpoints de cadastro de usuário e login | Será criado para que possamos observar o uso de autenticação e autorização de acesso aos endpoints na aplicação
+26/08/2023 | Backend | Criação dos contratos com as regras de validação para a importação do arquivo | Foram criados os contratos com as regras de validação para o processo de importação do arquivo com as transações. Estes contratos validam a estrutura e o conteúdo do arquivo antes de realizar a conversão dos dados para a persistência das informações no banco de dados.
