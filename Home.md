@@ -5,6 +5,8 @@
 * Elaboração da modelagem de dados
 * [Backend] Criação da configuração básica da API
 * [Backend] Criação dos endpoints de criação de usuário e login
+* [Backend] Criação dos contratos contendo as regras de validação para o processo de importação do arquivo de transações.
+* [Backend] Criação do fluxo de importação do arquivo de transações.
 
 # Arquitetura 
 
@@ -17,11 +19,11 @@ Descrição da tarefa abordada:
 
 _Surgiu uma nova demanda urgente e precisamos de uma área exclusiva para fazer o upload de um arquivo das transações feitas na venda de produtos por nossos clientes. Nossa plataforma trabalha no modelo criador-afiliado, sendo assim um criador pode vender seus produtos e ter 1 ou mais afiliados também vendendo esses produtos, desde que seja paga uma comissão por venda._
 
-* A caracterização do vínculo entre o criador e o afiliado é tida pelo produto e pelo vendedor aonde neste contexto, um produto está associado a vários vendedores.
-* Será criada uma tabela para produtos, vendedores, e tipos de transações para fins de normalização dos dados.
-* O conteúdo do arquivo será gravado em uma tabela de transações.
+* A caracterização do vínculo entre o criador e o afiliado é tida pelo produto (_product_) e pelo vendedor (_seller_) aonde neste contexto, um produto (_product_) está associado a vários vendedores (_sellers_).
+* Será criada uma tabela para produtos (_products_), vendedores (_sellers_), e tipos de transações financeiras (_financial transaction types_) para fins de normalização dos dados.
+* O conteúdo do arquivo será gravado em uma tabela de transações financeiras (_financial transactions_).
 
-![image](https://github.com/filipimosquini/Fullstack-Afiliados/assets/5280221/aa52fcc2-2c8a-4e3c-9086-54f49ca9ca4f)
+![image](https://github.com/filipimosquini/Fullstack-Afiliados/assets/5280221/d6fe6926-6bfb-4da2-8baa-34590cf90ada)
 
 # Diário de desenvolvimento
 
