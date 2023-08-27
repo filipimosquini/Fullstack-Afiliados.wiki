@@ -7,6 +7,7 @@
 * [Backend] Criação dos endpoints de criação de usuário e login
 * [Backend] Criação dos contratos contendo as regras de validação para o processo de importação do arquivo de transações financeiras.
 * [Backend] Criação do fluxo de importação do arquivo de transações financeiras.
+* [Backend] Configuração do swagger e documentação dos endpoints da API.
 
 # Arquitetura 
 
