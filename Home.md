@@ -9,6 +9,7 @@
 * [Backend] Criação do fluxo de importação do arquivo de transações financeiras.
 * [Backend] Configuração do swagger e documentação dos endpoints da API.
 * [Backend] Criação dos testes unitários.
+* [Backend] Criação da query de listagem das transações importadas
 
 # Arquitetura 
 
@@ -45,3 +46,4 @@ Data | Contexto | Motivação | Justificativa
 26/08/2023 | Backend | Criação do fluxo de importação do arquivo de transações financeiras | Finalização do fluxo de importação do arquivo de transações financeiras
 27/08/2023 | Backend | Cria a documentação da API | Configura o swagger para exibir a documentação da API e permitir a adição do token JWT ao acessar endpoints que requeira autenticação
 27/08/2023 | Backend | Cria os testes unitários | Cria os testes unitários para as regras de negócio e contratos de validações
+28/08/2023 | Backend | Cria a query de listagem das transações importadas | 
