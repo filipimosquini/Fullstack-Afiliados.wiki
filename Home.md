@@ -46,4 +46,4 @@ Data | Contexto | Motivação | Justificativa
 26/08/2023 | Backend | Criação do fluxo de importação do arquivo de transações financeiras | Finalização do fluxo de importação do arquivo de transações financeiras
 27/08/2023 | Backend | Cria a documentação da API | Configura o swagger para exibir a documentação da API e permitir a adição do token JWT ao acessar endpoints que requeira autenticação
 27/08/2023 | Backend | Cria os testes unitários | Cria os testes unitários para as regras de negócio e contratos de validações
-28/08/2023 | Backend | Cria a query de listagem das transações importadas | 
+28/08/2023 | Backend | Cria a query de listagem das transações importadas | A query retorna os vendedores e o valor total de transações e os detalhes utilizados para o cálculo do valor total
