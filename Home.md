@@ -12,8 +12,8 @@
 * [Backend] Criação da query de listagem das transações importadas
 * [Frontend] Cria os componentes os módulos de usuário, navegação e transações financeiras
 * [Frontend] Ajuste dos componentes para o tratamento de erros da aplicação
-* [Backend] Ajusta o envio do arquivo para importação
 * [Frontend] Realiza ajustes finais na aplicação web
+* [Backend] Realiza ajustes finais na API
 * [Infraestrutura] Configura o docker compose para a execução da aplicação
 
 # Arquitetura 
