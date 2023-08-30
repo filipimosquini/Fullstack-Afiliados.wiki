@@ -18,7 +18,7 @@
 
 # Arquitetura 
 
-Será adotada a arquitetura em três camadas.
+Foi adotada a arquitetura em três camadas.
 A motivação para esta decisão se dá pelo fato de a complexidade da demanda abordada e o escopo neste projeto ser pequena, logo, não há necessidade de uma arquitetura mais complexa.
 
 # Modelagem de dados
