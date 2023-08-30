@@ -10,6 +10,11 @@
 * [Backend] Configuração do swagger e documentação dos endpoints da API.
 * [Backend] Criação dos testes unitários.
 * [Backend] Criação da query de listagem das transações importadas
+* [Frontend] Cria os componentes os módulos de usuário, navegação e transações financeiras
+* [Frontend] Ajuste dos componentes para o tratamento de erros da aplicação
+* [Backend] Ajusta o envio do arquivo para importação
+* [Frontend] Realiza ajustes finais na aplicação web
+* [Infraestrutura] Configura o docker compose para a execução da aplicação
 
 # Arquitetura 
 
@@ -42,8 +47,13 @@ Data | Contexto | Motivação | Justificativa
 25/08/2023 | Backend | Criação do projeto Infra.CrossCutting | Criado para classificar classes que podem ser usados em mais de uma camada da arquitetura.
 25/08/2023 | Backend | Criação do projeto Infra.Ioc | Criado para configurar as dependências do container de injeção de dependências para que seja usada na configuração da API
 25/08/2023 | Backend | Criação dos endpoints de cadastro de usuário e login | Será criado para que possamos observar o uso de autenticação e autorização de acesso aos endpoints na aplicação
-26/08/2023 | Backend | Criação dos contratos com as regras de validação para a importação do arquivo | Foram criados os contratos com as regras de validação para o processo de importação do arquivo com as transações. Estes contratos validam a estrutura e o conteúdo do arquivo antes de realizar a conversão dos dados para a persistência das informações no banco de dados.
+26/08/2023 | Backend | Criação dos contratos com as regras de validação para a importação do arquivo | Foram criados os contratos com as regras de validação para o processo de importação do arquivo com as transações. Estes contratos validam a estrutura e o conteúdo do arquivo antes de realizar a conversão dos dados para a persistência das informações no banco de dados
 26/08/2023 | Backend | Criação do fluxo de importação do arquivo de transações financeiras | Finalização do fluxo de importação do arquivo de transações financeiras
 27/08/2023 | Backend | Cria a documentação da API | Configura o swagger para exibir a documentação da API e permitir a adição do token JWT ao acessar endpoints que requeira autenticação
 27/08/2023 | Backend | Cria os testes unitários | Cria os testes unitários para as regras de negócio e contratos de validações
 28/08/2023 | Backend | Cria a query de listagem das transações importadas | A query retorna os vendedores e o valor total de transações e os detalhes utilizados para o cálculo do valor total
+29/08/2023 | Frontend | Cria os componentes os módulos de usuário, navegação e transações financeiras | Estes módulos serão responsáveis pelas ações que a aplicação executará
+29/08/2023 | Frontend | Ajuste dos componentes para o tratamento de erros da aplicação | Os erros não estavam sendo exibidos corretamente, logo foi realizado este ajuste
+30/08/2023 | Backend | Ajusta o envio do arquivo para importação adicionando o content type ao request | Esta alteração foi realizada pois o método usado para obter o content type utiliza uma DLL do windows e assim não funcionaria em ambiente linux.
+30/08/2023 | Frontend | Realiza ajustes finais na aplicação web |  
+30/08/2023 | Infraestrutura | Configura o docker compose para a execução da aplicação |  
